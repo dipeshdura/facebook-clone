@@ -6,9 +6,10 @@
 }
 
 .right{
-    position: fixed;
-    width: 50%;
-    overflow-y: scroll;
+    position: sticky;
+    top: 80px;
+    max-height: calc(100vh - 80px);
+    overflow-y: auto;
     margin-top: 25px;
     color:var(--var-grey);
 }
@@ -65,7 +66,6 @@
 /* contact start */
 .contact_details{
     margin-right: 15px;
-    width: 40%;
 }
 .contact_head{
     display: flex;

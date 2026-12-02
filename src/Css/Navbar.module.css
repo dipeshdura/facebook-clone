@@ -208,9 +208,6 @@ position: absolute;
         padding-right: 0px;
         margin-right: 4px;
     }
-    .left_section{
-        min-width: none;
-    }
 }
 @media (max-width:1099px) {
     .menu_icon_box{
@@ -245,7 +242,22 @@ position: absolute;
 
 }
 @media (max-width:400px) {
-    .header_container{
-        justify-content: normal;
+    .left_section,
+    .second_menu_box {
+        margin-left: 6px;
+    }
+    .second_menu_box .navbar_link {
+        padding-inline: 10px;
+    }
+    .right_section {
+        gap: 4px;
+        margin-right: 6px;
+    }
+    .create_icon,
+    .message_icon,
+    .notification_icon,
+    .profile_icon {
+        width: 34px;
+        height: 34px;
     }
 }

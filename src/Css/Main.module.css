@@ -28,6 +28,7 @@
 .right_box{
     flex: 1 1 25%;
     margin-left: 8em;
+    min-width: 0;
 }
 /* story start */
 .story_container{
@@ -373,7 +374,7 @@ background-color: rgb(228, 228, 228);
 .share_icon{
       width: 25px;
     height: 25px;
-};
+}
 
 /* post card end */
 @media (max-width:1200px){
@@ -392,7 +393,7 @@ background-color: rgb(228, 228, 228);
     }
     .right_box{
         margin-left: 2em !important;
-        margin-right: 6em !important;
+        margin-right: 1em !important;
     }
 }
 @media(max-width:1100px){
@@ -401,16 +402,49 @@ background-color: rgb(228, 228, 228);
     }
 }
 @media (max-width:1099px) {
-    .middle_box{
-            min-width:none !important;
-        margin-left: 0px;
+    .left_box {
+        display: none;
     }
-
+    .middle_box {
+        min-width: 0;
+        margin-left: 0;
+    }
 }
-@media (max-width:1050px) {
-    .middle_box{
-        min-width: none;
-        margin-left: 0px;
+
+@media (max-width:899px) {
+    .container_box {
+        padding-inline: 12px;
+    }
+    .right_box {
+        display: none;
+    }
+    .post_topic input {
+        width: calc(100% - 24px);
+    }
+}
+
+@media (max-width:599px) {
+    .post_activity {
+        margin-inline: 0;
+        gap: 4px;
+    }
+    .live_video,
+    .photo_video,
+    .feeling_activity {
+        gap: 4px;
+        padding: 8px 4px;
+    }
+    .post_texture {
+        font-size: 12px;
+    }
+    .post_card_react {
+        padding-inline: 0;
+    }
+    .like_section_box,
+    .comment_section_box,
+    .share_section_box {
+        gap: 4px;
+        padding-inline: 4px;
     }
 }
 /* @media (max-width:899px) {

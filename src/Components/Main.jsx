@@ -157,11 +157,6 @@ function Main() {
                   <TbShare3 className={main.share_icon}/> Share</div>
                   </div>
                 </div>
-                <div className="interact_info">
-                  <div className="interact-img">
-                    <img src="" alt="" />
-                  </div>
-                </div>
               </div>
               </div>
 
@@ -231,11 +226,6 @@ function Main() {
                 <div className={main.share_section}>
                   <div className={main.share_section_box}>
                   <TbShare3 className={main.share_icon}/> Share</div>
-                  </div>
-                </div>
-                <div className="interact_info">
-                  <div className="interact-img">
-                    <img src="" alt="" />
                   </div>
                 </div>
               </div>
